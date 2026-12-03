@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Создание портфолио</title>
+<link
+href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Spa
+ce+Grotesk:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div style="text-align: center; margin-top: 40px;">
+<a href="{{ url_for('home') }}" class="button-secondary">← На главную</a>
+    </div>
+<h1 class="form-title">Создай своё портфолио</h1>
+<form action="/generate" method="POST"
+enctype="multipart/form-data">
+<div>
+        <label for="name">Имя</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+
+      <div>
+        <label for="about">О себе</label>
+        <textarea id="about" name="about" rows="4" cols="40"></textarea>
+      </div>
+
+      <div>
+        <label for="skills">Навыки (через запятую)</label>
+        <input type="text" id="skills" name="skills">
+      </div>
+
+      <div>
+        <label for="github">GitHub username</label>
+        <input type="text" id="github" name="github">
+      </div>
+
+      <div>
+        <label for="telegram">Telegram</label>
+        <input type="text" id="telegram" name="telegram">
+      </div>
+
+      <div>
+        <label for="avatar">Загрузка аватара</label>
+        <input type="file" id="avatar" name="avatar" accept="image/*">
+      </div>
+
+      <button type="submit">Создать</button>
+
+
+</form>
+
+</body>
+</html>
